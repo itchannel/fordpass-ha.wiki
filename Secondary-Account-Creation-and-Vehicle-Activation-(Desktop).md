@@ -1,6 +1,7 @@
 ### Precondition:
 - Have access to a secondary email account
 - Have your VIN number
+- Mobile device
 
 ### Steps:
 
@@ -19,16 +20,23 @@
 
 4. **Confirmation:**
    - Confirm successful account creation.
-   - Log in to your new FordPass account using the created credentials.
+   - Log in to your new Ford account using the created credentials.
 
 5. **Add Vehicle:**
+   - Click "Add a vehicle"
    - Enter the VIN number of your vehicle.
+   - Click "Update"
    - Wait for the website to find your vehicle.
+
+6. **Mobile Activation:**
+   - If not installed; Download and Install the FordPass app on your mobile device.
+   - Open the FordPass application.
+   - Login with your new credentials.
    - Proceed through the prompts to activate your vehicle.
    - When prompted; Tap "Request Access" to request access from your main account.
 
-6. **Authorization:**
-   - Log in to your main FordPass account.
+7. **Authorization:**
+   - Log in to your main FordPass account through the app.
    - Authorize your new account to access and control your vehicle.
 
 ### Conclusion:
