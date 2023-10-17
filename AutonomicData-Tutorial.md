@@ -33,7 +33,8 @@ This can be done using the VSCode Add-on for Home Assistant, or through a termin
 
 `Please enter your VIN into the python script` You need to manually input your VIN into the script.
 
-`Error finding FordPass token text file:` The script is looking for your EMAIL_fordpass_token.txt file. In the above example I used `ls -lh` to verify that file exists, and has data.
+`Error finding FordPass token text file:` The script is looking for your EMAIL_fordpass_token.txt file. 
+In the above example I used `ls -lh` to verify that my token file exists, and that it contains data.
 
 `HTTP Error: 403 Client Error: Forbidden for url: https://api.autonomic.ai/v1beta/telemetry/sources/fordpass/vehicles/<VIN>` This means you are not being blocked when trying to access the new API.
 
