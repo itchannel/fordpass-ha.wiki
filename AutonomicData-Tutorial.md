@@ -13,16 +13,16 @@ This can be done using the VSCode Add-on for Home Assistant, or through a termin
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/ff114592-b463-49c2-a3e5-0add9706caa6)
 
 2. Open `autonomicData.py` and add the VIN of the vehicles you wish to return data from.
-
   * Add your vehicle information, if desired, or disable redaction (not recommended if you wish to share this data)
 
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/82efab4d-554f-4893-8afb-e6ba53ac729e)
 
 
 3. Open the VSCode Terminal
-4. Ensure you are in the correct directory `/config/custom_components/fordpass`
+4. Ensure you are in the correct directory
   * `cd /config/custom_components/fordpass`
 5. Execute `python3 autonomicData.py`
+
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/054e21da-6d2d-45f5-8a3e-a08f3dd464c1)
 
 
