@@ -8,5 +8,5 @@
     - [Desktop](https://github.com/itchannel/fordpass-ha/wiki/Secondary-Account-Creation-and-Vehicle-Activation-(Desktop))
 
 ### FAQ
-- Commonly seen error messages
+- [Commonly seen error messages](https://github.com/itchannel/fordpass-ha/wiki/Commonly-Seen-Errors)
 
