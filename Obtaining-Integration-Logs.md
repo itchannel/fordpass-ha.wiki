@@ -1,6 +1,7 @@
 If debug logs are required or you are currently experiencing issues please follow the below process to provide these logs. 
 
-## Logs may contain sensitive data so either please email me them direct github@itchannel.me or ensure you've sanitized them before attaching to a github issue.
+## 
+Logs may contain sensitive data so either please email me them direct github@itchannel.me or ensure you've sanitized them before attaching to a github issue.
 
 
 ### Step 1 
