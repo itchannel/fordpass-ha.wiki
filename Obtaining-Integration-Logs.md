@@ -27,3 +27,33 @@ Create an issue on the github repo and provide the following information:
 * HA version
 * What is the issue you are experiencing
 * Link to log file or note to say you've sent it privately.
+
+## If experiencing issues installing or adding the integration then the following can logging can be enable in your configuration.yaml file to provide debug logs on install. 
+
+### Step 1
+Load up configuration.yaml in VScode or other file editor
+
+### Step 2
+Add the following lines:
+
+```
+logger:
+  default: warning
+  logs:
+    custom_components.fordpass: debug
+```
+
+As shown in the below screenshot
+
+![image](https://github.com/itchannel/fordpass-ha/assets/5840973/24ec1f19-b7bc-4af1-bc5c-8d8cee284a3b)
+
+### Step 3
+Restart Home Assistant to apply changes and then try adding the integration. 
+
+### Step 4
+If you visit the general log page ({HOME_ASSISTANT_URL}/config/logs) you should see more verbose logging for the Fordpass integration
+
+### Step 5
+Please provide this information as per Step 6 above. 
+
+
