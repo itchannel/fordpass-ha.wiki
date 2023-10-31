@@ -28,7 +28,7 @@ Create an issue on the github repo and provide the following information:
 * What is the issue you are experiencing
 * Link to log file or note to say you've sent it privately.
 
-## If experiencing issues installing or adding the integration then the following can logging can be enable in your configuration.yaml file to provide debug logs on install. 
+## If experiencing issues installing or adding the integration then the following logging can be enabled in your configuration.yaml file to provide debug logs on install. 
 
 ### Step 1
 Load up configuration.yaml in VScode or other file editor
