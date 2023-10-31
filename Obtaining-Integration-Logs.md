@@ -3,6 +3,7 @@ If debug logs are required or you are currently experiencing issues please follo
 ## 
 Logs may contain sensitive data so either please email me them direct github@itchannel.me or ensure you've sanitized them before attaching to a github issue.
 
+## Obtaining logs via debug button in integration
 
 ### Step 1 
 In home assistant go the the integration page ({YOUR_HA_URL}/config/integrations/integration/fordpass)
@@ -29,7 +30,8 @@ Create an issue on the github repo and provide the following information:
 * What is the issue you are experiencing
 * Link to log file or note to say you've sent it privately.
 
-## If experiencing issues installing or adding the integration then the following logging can be enabled in your configuration.yaml file to provide debug logs on install. 
+## Obtaining logs via configuration.yaml
+If experiencing issues installing or adding the integration then the following logging can be enabled in your configuration.yaml file to provide debug logs on install. 
 
 ### Step 1
 Load up configuration.yaml in VScode or other file editor
