@@ -1,5 +1,5 @@
 # New Login Flow
-## This new method does require so manual input, including using browser tools!
+## This new method does require some manual input, including using browser tools!
 
 
 **Step1:**
