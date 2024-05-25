@@ -3,6 +3,7 @@
 
 > :warning: Although I have tested this locally, I can't guarantee the method will last as Ford are consistently making changes!
 
+**This requires the 1.70 branch, as this has not been fully detected you will need to manually grab the files to test**
 
 **Step1:**
 Enter your Fordpass username and choose the region you are from
