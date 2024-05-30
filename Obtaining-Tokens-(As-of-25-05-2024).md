@@ -16,9 +16,9 @@ Copy the URL that has been generated and visit it in your browser. Ensure you ha
 
 ![image](https://github.com/itchannel/fordpass-ha/assets/5840973/5c257657-d2c6-4053-98b3-c3a1f279ccd5)
 
-❗  The website will not load, it will continue to spin. At this point you are able to obtain the code by using the browser tools.
-
 Once Logged in go to the Network tab of the web console and view the headers section. You are looking for the contents of the "Location Header" as shown in the pic below (Make sure you copy the raw output and not the wrapped text)
+
+❗**NOTE: **The website will not fully load. The login page will just continue to spin. It is at this point you are able to obtain the code by using the browser tools.
 
 ![webrequst](https://github.com/itchannel/fordpass-ha/assets/5840973/994ee221-7508-43c5-81c9-0f89ae2191a3)
 
