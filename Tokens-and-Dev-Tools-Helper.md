@@ -40,4 +40,5 @@
 
 * Find the `Location` section and copy the entire string. Then proceed with installation
 
-![image](https://github.com/itchannel/fordpass-ha/assets/145411069/d2a25f4a-b705-4035-9e7e-3706c3607b7d)
+![image](https://github.com/itchannel/fordpass-ha/assets/145411069/c30d6d72-7a68-4497-8d31-a9499e045fbb)
+
