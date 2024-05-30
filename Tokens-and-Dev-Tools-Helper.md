@@ -1,6 +1,7 @@
-# Chrome
+# Chrome / Edge
 **Step1:**
 * Open developer tools by pressing F12 on the keyboard
+* Navigate to the URL provided through HomeAssistant
 
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/3324098a-723d-4a71-9cc0-012ae8b21a21)
 
@@ -20,3 +21,25 @@
 
 * Finally, highlight and copy this entire string and proceed with installation.
 
+# Firefox
+**Step1:**
+* Open developer tools by pressing F12 on the keyboard
+* Navigate to the URL provided through HomeAssistant
+![image](https://github.com/itchannel/fordpass-ha/assets/145411069/497b0915-d827-4494-b63b-d6d4fa8ea48c)
+
+**Step2:**
+* Enter your credentials to login to Ford with the developer tools opened
+* Select the item populated under Network
+  * This will open a new section
+![image](https://github.com/itchannel/fordpass-ha/assets/145411069/1591c82c-7583-491f-b346-6ebcfa6c8c7b)
+
+* In the `Headers` tab, scroll down until you find `Response Headers`
+* Find the `Location` section and copy this entire string. Then proceed with installation
+
+![image](https://github.com/itchannel/fordpass-ha/assets/145411069/d2a25f4a-b705-4035-9e7e-3706c3607b7d)
+
+
+# Edge
+**Step1:**
+* Open developer tools by pressing F12 on the keyboard
+* Navigate to the URL provided through HomeAssistant
