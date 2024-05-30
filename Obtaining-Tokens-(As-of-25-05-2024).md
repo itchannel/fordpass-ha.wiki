@@ -18,6 +18,7 @@ Copy the URL that has been generated and visit it in your browser. Ensure you ha
 ![image](https://github.com/itchannel/fordpass-ha/assets/5840973/5c257657-d2c6-4053-98b3-c3a1f279ccd5)
 
 [:link: Chromium based dev tools helper (Chrome / Edge)](https://github.com/itchannel/fordpass-ha/wiki/Tokens-and-Dev-Tools-Helper#chrome--edge)
+
 [:link: Firefox dev tools helper](https://github.com/itchannel/fordpass-ha/wiki/Tokens-and-Dev-Tools-Helper#firefox)
 
 Once Logged in go to the Network tab of the web console and view the headers section. You are looking for the contents of the "Location Header" as shown in the pic below (Make sure you copy the raw output and not the wrapped text)
