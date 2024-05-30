@@ -1,4 +1,6 @@
-# Chrome / Edge
+# Chromium Based (Chrome / Edge)
+❗ Photos are taken in Google Chrome. Edge will look differently but the same steps apply
+
 **Step1:**
 * Open developer tools by pressing F12 on the keyboard
 * Navigate to the URL provided through HomeAssistant
@@ -37,9 +39,3 @@
 * Find the `Location` section and copy this entire string. Then proceed with installation
 
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/d2a25f4a-b705-4035-9e7e-3706c3607b7d)
-
-
-# Edge
-**Step1:**
-* Open developer tools by pressing F12 on the keyboard
-* Navigate to the URL provided through HomeAssistant
