@@ -18,5 +18,5 @@
 
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/5fe99405-f57b-4d63-b0b3-84afa1bbae76)
 
-* Finally, highlight and copy this entire string and enter it into the text box.
+* Finally, highlight and copy this entire string and proceed with installation.
 
