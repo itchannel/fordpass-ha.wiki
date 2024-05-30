@@ -31,11 +31,13 @@
 
 **Step2:**
 * Enter your credentials to login to Ford with the developer tools opened
-* Select the item populated under Network
+* Press *Sign In*
+* Select the item populated under Network (Item 1 in the photo below)
   * This will open a new section
+* In the `Headers` tab, scroll down until you find `Response Headers` (Item 2 in the photo below)
+
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/1591c82c-7583-491f-b346-6ebcfa6c8c7b)
 
-* In the `Headers` tab, scroll down until you find `Response Headers`
-* Find the `Location` section and copy this entire string. Then proceed with installation
+* Find the `Location` section and copy the entire string. Then proceed with installation
 
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/d2a25f4a-b705-4035-9e7e-3706c3607b7d)
