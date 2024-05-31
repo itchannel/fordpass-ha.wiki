@@ -1,5 +1,6 @@
 # Chromium Based (Chrome / Edge)
 ❗ Photos are taken in Google Chrome. Edge will look differently but the same steps apply
+
 Note: It is recommended to disable any ad-blockers or extension that might interfere with this process. Alternatively, you can use a private window.
 
 **Step1:**
