@@ -1,6 +1,6 @@
 ## Chromium Based (Chrome / Edge) 
 
-❗ Photos are taken in Google Chrome. Edge will look differently but the same steps apply
+❗Photos are taken in Google Chrome. Edge will look differently but the same steps apply
 
 > [!NOTE]
 > It is recommended to disable any ad-blockers or extensions that might interfere with this process.  
@@ -58,7 +58,8 @@ Users have also reported issues using Firefox specifically.
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/1591c82c-7583-491f-b346-6ebcfa6c8c7b)
 
 5. Find the `Location` section and copy the entire string.
-6. Proceed with installation
 
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/c30d6d72-7a68-4497-8d31-a9499e045fbb)
+
+6. Proceed with installation
 
