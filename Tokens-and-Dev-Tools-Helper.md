@@ -57,7 +57,7 @@ Users have also reported issues using Firefox specifically.
 
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/1591c82c-7583-491f-b346-6ebcfa6c8c7b)
 
-5. Find the `Location` section and copy the entire string.
+5. Find the `Location` section and copy the entire string. (Ensure you use raw mode as Firefox will wrap the token causing it to not work due to the inclusion of newline characters)
 
 ![image](https://github.com/itchannel/fordpass-ha/assets/145411069/c30d6d72-7a68-4497-8d31-a9499e045fbb)
 
